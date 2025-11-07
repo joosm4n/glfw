@@ -101,6 +101,7 @@ project "GLFW"
 	filter "configurations:Debug"
 		runtime "Debug"
 		symbols "on"
+		buildoptions { "/MP" }
 
 	filter { "system:windows", "configurations:Debug-AS" }	
 		runtime "Debug"
@@ -111,8 +112,10 @@ project "GLFW"
 	filter "configurations:Release"
 		runtime "Release"
 		optimize "speed"
+		buildoptions { "/MP" }
 
     filter "configurations:Dist"
 		runtime "Release"
 		optimize "speed"
         symbols "off"
+		buildoptions { "/MP" }
